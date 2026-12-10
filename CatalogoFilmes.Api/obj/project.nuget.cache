@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "aEBFWpnABq4=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\flant\\.copilot\\chats\\d6d0097f-ebcd-40c2-ae49-92ed09196c78\\CatalogoFilmes.Api\\CatalogoFilmes.Api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\flant\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.16\\microsoft.aspnetcore.openapi.10.0.16.nupkg.sha512",
+    "C:\\Users\\flant\\.nuget\\packages\\microsoft.openapi\\2.13.0\\microsoft.openapi.2.13.0.nupkg.sha512"
+  ],
+  "logs": []
+}

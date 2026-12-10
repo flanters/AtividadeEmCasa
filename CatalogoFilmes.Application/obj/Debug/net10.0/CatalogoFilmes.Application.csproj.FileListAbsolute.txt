@@ -1,0 +1,15 @@
+C:\Users\flant\.copilot\chats\d6d0097f-ebcd-40c2-ae49-92ed09196c78\CatalogoFilmes.Application\bin\Debug\net10.0\CatalogoFilmes.Application.deps.json
+C:\Users\flant\.copilot\chats\d6d0097f-ebcd-40c2-ae49-92ed09196c78\CatalogoFilmes.Application\bin\Debug\net10.0\CatalogoFilmes.Application.dll
+C:\Users\flant\.copilot\chats\d6d0097f-ebcd-40c2-ae49-92ed09196c78\CatalogoFilmes.Application\bin\Debug\net10.0\CatalogoFilmes.Application.pdb
+C:\Users\flant\.copilot\chats\d6d0097f-ebcd-40c2-ae49-92ed09196c78\CatalogoFilmes.Application\bin\Debug\net10.0\CatalogoFilmes.Domain.dll
+C:\Users\flant\.copilot\chats\d6d0097f-ebcd-40c2-ae49-92ed09196c78\CatalogoFilmes.Application\bin\Debug\net10.0\CatalogoFilmes.Domain.pdb
+C:\Users\flant\.copilot\chats\d6d0097f-ebcd-40c2-ae49-92ed09196c78\CatalogoFilmes.Application\obj\Debug\net10.0\CatalogoFilmes.Application.csproj.AssemblyReference.cache
+C:\Users\flant\.copilot\chats\d6d0097f-ebcd-40c2-ae49-92ed09196c78\CatalogoFilmes.Application\obj\Debug\net10.0\CatalogoFilmes.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\flant\.copilot\chats\d6d0097f-ebcd-40c2-ae49-92ed09196c78\CatalogoFilmes.Application\obj\Debug\net10.0\CatalogoFilmes.Application.AssemblyInfoInputs.cache
+C:\Users\flant\.copilot\chats\d6d0097f-ebcd-40c2-ae49-92ed09196c78\CatalogoFilmes.Application\obj\Debug\net10.0\CatalogoFilmes.Application.AssemblyInfo.cs
+C:\Users\flant\.copilot\chats\d6d0097f-ebcd-40c2-ae49-92ed09196c78\CatalogoFilmes.Application\obj\Debug\net10.0\CatalogoFilmes.Application.csproj.CoreCompileInputs.cache
+C:\Users\flant\.copilot\chats\d6d0097f-ebcd-40c2-ae49-92ed09196c78\CatalogoFilmes.Application\obj\Debug\net10.0\Catalogo.12912E7A.Up2Date
+C:\Users\flant\.copilot\chats\d6d0097f-ebcd-40c2-ae49-92ed09196c78\CatalogoFilmes.Application\obj\Debug\net10.0\CatalogoFilmes.Application.dll
+C:\Users\flant\.copilot\chats\d6d0097f-ebcd-40c2-ae49-92ed09196c78\CatalogoFilmes.Application\obj\Debug\net10.0\refint\CatalogoFilmes.Application.dll
+C:\Users\flant\.copilot\chats\d6d0097f-ebcd-40c2-ae49-92ed09196c78\CatalogoFilmes.Application\obj\Debug\net10.0\CatalogoFilmes.Application.pdb
+C:\Users\flant\.copilot\chats\d6d0097f-ebcd-40c2-ae49-92ed09196c78\CatalogoFilmes.Application\obj\Debug\net10.0\ref\CatalogoFilmes.Application.dll

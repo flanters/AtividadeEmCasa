@@ -1,0 +1,12 @@
+C:\Users\flant\.copilot\chats\d6d0097f-ebcd-40c2-ae49-92ed09196c78\CatalogoFilmes.Domain\bin\Debug\net10.0\CatalogoFilmes.Domain.deps.json
+C:\Users\flant\.copilot\chats\d6d0097f-ebcd-40c2-ae49-92ed09196c78\CatalogoFilmes.Domain\bin\Debug\net10.0\CatalogoFilmes.Domain.dll
+C:\Users\flant\.copilot\chats\d6d0097f-ebcd-40c2-ae49-92ed09196c78\CatalogoFilmes.Domain\bin\Debug\net10.0\CatalogoFilmes.Domain.pdb
+C:\Users\flant\.copilot\chats\d6d0097f-ebcd-40c2-ae49-92ed09196c78\CatalogoFilmes.Domain\obj\Debug\net10.0\CatalogoFilmes.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\flant\.copilot\chats\d6d0097f-ebcd-40c2-ae49-92ed09196c78\CatalogoFilmes.Domain\obj\Debug\net10.0\CatalogoFilmes.Domain.AssemblyInfoInputs.cache
+C:\Users\flant\.copilot\chats\d6d0097f-ebcd-40c2-ae49-92ed09196c78\CatalogoFilmes.Domain\obj\Debug\net10.0\CatalogoFilmes.Domain.AssemblyInfo.cs
+C:\Users\flant\.copilot\chats\d6d0097f-ebcd-40c2-ae49-92ed09196c78\CatalogoFilmes.Domain\obj\Debug\net10.0\CatalogoFilmes.Domain.csproj.CoreCompileInputs.cache
+C:\Users\flant\.copilot\chats\d6d0097f-ebcd-40c2-ae49-92ed09196c78\CatalogoFilmes.Domain\obj\Debug\net10.0\CatalogoFilmes.Domain.dll
+C:\Users\flant\.copilot\chats\d6d0097f-ebcd-40c2-ae49-92ed09196c78\CatalogoFilmes.Domain\obj\Debug\net10.0\refint\CatalogoFilmes.Domain.dll
+C:\Users\flant\.copilot\chats\d6d0097f-ebcd-40c2-ae49-92ed09196c78\CatalogoFilmes.Domain\obj\Debug\net10.0\CatalogoFilmes.Domain.pdb
+C:\Users\flant\.copilot\chats\d6d0097f-ebcd-40c2-ae49-92ed09196c78\CatalogoFilmes.Domain\obj\Debug\net10.0\ref\CatalogoFilmes.Domain.dll
+C:\Users\flant\.copilot\chats\d6d0097f-ebcd-40c2-ae49-92ed09196c78\CatalogoFilmes.Domain\obj\Debug\net10.0\Catalogo.D0030D49.Up2Date

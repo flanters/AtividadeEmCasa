@@ -1,0 +1,15 @@
+C:\Users\flant\.copilot\chats\d6d0097f-ebcd-40c2-ae49-92ed09196c78\CatalogoFilmes.Infrastructure\bin\Debug\net10.0\CatalogoFilmes.Infrastructure.deps.json
+C:\Users\flant\.copilot\chats\d6d0097f-ebcd-40c2-ae49-92ed09196c78\CatalogoFilmes.Infrastructure\bin\Debug\net10.0\CatalogoFilmes.Infrastructure.dll
+C:\Users\flant\.copilot\chats\d6d0097f-ebcd-40c2-ae49-92ed09196c78\CatalogoFilmes.Infrastructure\bin\Debug\net10.0\CatalogoFilmes.Infrastructure.pdb
+C:\Users\flant\.copilot\chats\d6d0097f-ebcd-40c2-ae49-92ed09196c78\CatalogoFilmes.Infrastructure\bin\Debug\net10.0\CatalogoFilmes.Domain.dll
+C:\Users\flant\.copilot\chats\d6d0097f-ebcd-40c2-ae49-92ed09196c78\CatalogoFilmes.Infrastructure\bin\Debug\net10.0\CatalogoFilmes.Domain.pdb
+C:\Users\flant\.copilot\chats\d6d0097f-ebcd-40c2-ae49-92ed09196c78\CatalogoFilmes.Infrastructure\obj\Debug\net10.0\CatalogoFilmes.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\flant\.copilot\chats\d6d0097f-ebcd-40c2-ae49-92ed09196c78\CatalogoFilmes.Infrastructure\obj\Debug\net10.0\CatalogoFilmes.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\flant\.copilot\chats\d6d0097f-ebcd-40c2-ae49-92ed09196c78\CatalogoFilmes.Infrastructure\obj\Debug\net10.0\CatalogoFilmes.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\flant\.copilot\chats\d6d0097f-ebcd-40c2-ae49-92ed09196c78\CatalogoFilmes.Infrastructure\obj\Debug\net10.0\CatalogoFilmes.Infrastructure.AssemblyInfo.cs
+C:\Users\flant\.copilot\chats\d6d0097f-ebcd-40c2-ae49-92ed09196c78\CatalogoFilmes.Infrastructure\obj\Debug\net10.0\CatalogoFilmes.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\flant\.copilot\chats\d6d0097f-ebcd-40c2-ae49-92ed09196c78\CatalogoFilmes.Infrastructure\obj\Debug\net10.0\Catalogo.CC4352C0.Up2Date
+C:\Users\flant\.copilot\chats\d6d0097f-ebcd-40c2-ae49-92ed09196c78\CatalogoFilmes.Infrastructure\obj\Debug\net10.0\CatalogoFilmes.Infrastructure.dll
+C:\Users\flant\.copilot\chats\d6d0097f-ebcd-40c2-ae49-92ed09196c78\CatalogoFilmes.Infrastructure\obj\Debug\net10.0\refint\CatalogoFilmes.Infrastructure.dll
+C:\Users\flant\.copilot\chats\d6d0097f-ebcd-40c2-ae49-92ed09196c78\CatalogoFilmes.Infrastructure\obj\Debug\net10.0\CatalogoFilmes.Infrastructure.pdb
+C:\Users\flant\.copilot\chats\d6d0097f-ebcd-40c2-ae49-92ed09196c78\CatalogoFilmes.Infrastructure\obj\Debug\net10.0\ref\CatalogoFilmes.Infrastructure.dll

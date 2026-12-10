@@ -1,0 +1,12 @@
+Questão 1 
+Conceitos de SDD: Desenvolvimento Orientado por Especificações - trata-se de uma abordagem de desenvolvimento de software na qual a equipe define primeiro os detalhes do que deve ser construído (requisitos, restrições, critérios de aceitação e casos especiais). É a principal referência para desenvolvedores e ferramentas de IA.
+Já no desenvolvimento baseado apenas em prompts, o código é gerado diretamente das instruções fornecidas à IA. 
+O SDD tem a vantagem de direcionar melhor o projeto, evitando retrabalho, bem como maior consistência e alinhamento.
+
+questão 2
+
+No SDD, Constitution define regras, Specify descreve requisitos, Plan organiza a solução, Tasks divide o trabalho e Implement gera o código. Definir tudo isso antes da implementação reduz ambiguidades, evita retrabalho e ajuda a IA a produzir um software mais alinhado aos objetivos do projeto.
+
+questão 3
+
+A camada de domínio contém as regras de negócio, a aplicação executa os casos de uso, a infraestrutura cuida de banco de dados e serviços externos, e a API recebe e responde às requisições. O Repository Pattern separa as regras de negócio do acesso aos dados. Com o SDD, essas regras são definidas na especificação, ajudando a IA a respeitar a arquitetura e manter cada responsabilidade em sua camada correta
